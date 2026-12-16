@@ -1,0 +1,19 @@
+config_version=5
+[application]
+config/name="ZenDrive City Simulator"
+run/max_fps=60
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+[rendering]
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+anti_aliasing/quality/msaa_3d=1
+textures/default_filters/use_nearest_mipmap_filter=false
+scaling_3d/scale=0.75
+textures/vram_compression/import_etc2_astc=true
+lights_and_shadows/directional_shadow/size=2048
